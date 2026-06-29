@@ -1,0 +1,15 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# PyInstaller 编译目录
+build/
+dist/
+*.spec
+
+# 配置文件（如果你不希望别人的电脑覆盖你的配置）
+pcba_config.json
+
+# 虚拟环境
+venv/
+env/
